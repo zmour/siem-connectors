@@ -1,6 +1,6 @@
 # Elastic
 
-You need the Kibana version given in the folder of the integration, and a user that can install Fleet integrations.
+You need Kibana 9.4 or a later 9.x version, and a user that can install Fleet integrations.
 
 1. Download the `.zip` of the connector from its folder. Do not unzip it.
 2. Send it to Kibana:
