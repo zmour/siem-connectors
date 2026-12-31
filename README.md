@@ -4,9 +4,9 @@ My integrations for four SIEM platforms, sorted by platform. **One integration =
 
 | Platform | Integrations | What you get | Official repository |
 |---|---|---|---|
-| [**Elastic**](elastic) | 91 | `.zip` package for Kibana | [elastic/integrations](https://github.com/elastic/integrations/pulls?q=is%3Apr+author%3Azmour) |
-| [**Google SecOps**](google) | 46 | `.zip` response integration | [chronicle/content-hub](https://github.com/chronicle/content-hub/pulls?q=is%3Apr+author%3Azmour) |
-| [**Microsoft Sentinel**](sentinel) | 37 | Solution with a Deploy button | [Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Azmour) |
+| [**Elastic**](elastic) | 111 | `.zip` package for Kibana | [elastic/integrations](https://github.com/elastic/integrations/pulls?q=is%3Apr+author%3Azmour) |
+| [**Google SecOps**](google) | 68 | `.zip` response integration | [chronicle/content-hub](https://github.com/chronicle/content-hub/pulls?q=is%3Apr+author%3Azmour) |
+| [**Microsoft Sentinel**](sentinel) | 55 | Solution with a Deploy button | [Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Azmour) |
 | [**Splunk**](splunk) | 199 | One repository for each app or add-on | [My repositories](https://github.com/zmour?tab=repositories&q=splunk) |
 
 > [!WARNING]
